@@ -246,7 +246,7 @@
 			"fontStyle": "italic"
 		},
 		"comment:go": {
-			"foreground": "#5c6370",
+			"foreground": "#0fc203",
 			"fontStyle": "italic"
 		},
 		"keyword:go": {
@@ -718,7 +718,7 @@
 				"comment.block.go"
 			],
 			"settings": {
-				"foreground": "#5c6370",
+				"foreground": "#0fc203",
 				"fontStyle": "italic"
 			}
 		},

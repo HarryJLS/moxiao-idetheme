@@ -12,8 +12,8 @@ lighter `#282c34`.
 * **Vivid syntax** — lime comments, turquoise strings, magenta keywords, hot-pink instance fields
 * **Semantic highlighting** — parameters, locals, instance fields and static fields each get their own
   color, matching how IntelliJ distinguishes them
-* **Language-aware overrides** — Java keywords and strings, and Go comments, follow the source scheme's
-  per-language rules instead of the generic defaults
+* **Language-aware overrides** — Java keywords and strings follow the source scheme's per-language
+  rules; Go comments use green italics
 * **Themed terminal** — all 16 ANSI colors, plus git decorations and bracket-pair colors
 
 ## Installation
