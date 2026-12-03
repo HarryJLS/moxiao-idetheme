@@ -18,8 +18,9 @@ lighter `#282c34`.
 
 ## Installation
 
-Download the VSIX from a successful **Package VSIX** run under the repository's **Actions** tab:
-open the run, download the `moxiao-theme-vsix` artifact, and extract the `.vsix` file.
+Download the `.vsix` from the [Releases](https://github.com/HarryJLS/moxiao-idetheme/releases) page.
+Tagged builds are published there directly; any other build is available as the
+`moxiao-theme-vsix` artifact of a **Package VSIX** run under the **Actions** tab.
 In VS Code, run **Extensions: Install from VSIX...** from the command palette and select that file.
 
 For local development, you can also use the folder directly:
@@ -46,6 +47,13 @@ npm run package
 
 The VSIX is written to `dist/`. GitHub Actions runs the same build on pushes,
 pull requests, and manual dispatches, and keeps the downloadable artifact for 30 days.
+
+Pushing a tag publishes the built VSIX as a GitHub Release:
+
+```sh
+git tag v2.0.0
+git push origin v2.0.0
+```
 
 ## Requirements
 

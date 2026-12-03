@@ -2,7 +2,7 @@
     "name": "moxiao-theme",
     "displayName": "Moxiao Theme",
     "description": "A vivid dark theme with near-black backgrounds, ported from a personal IntelliJ IDEA One Dark Vivid Italic scheme",
-    "version": "1.2.1",
+    "version": "2.0.0",
     "publisher": "eserozvataf",
     "scripts": {
         "package": "mkdir -p dist && vsce package --no-dependencies --out dist/"
