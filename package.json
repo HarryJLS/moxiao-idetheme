@@ -1,9 +1,15 @@
 {
-    "name": "one-dark-pro-monokai-darker",
-    "displayName": "One Dark Pro Monokai Darker Theme",
-    "description": "A Darker One Dark Pro variation with Monokai scheme",
-    "version": "1.1.0",
+    "name": "moxiao-theme",
+    "displayName": "Moxiao Theme",
+    "description": "A vivid dark theme with near-black backgrounds, ported from a personal IntelliJ IDEA One Dark Vivid Italic scheme",
+    "version": "1.2.0",
     "publisher": "eserozvataf",
+    "scripts": {
+        "package": "mkdir -p dist && vsce package --no-dependencies --out dist/"
+    },
+    "devDependencies": {
+        "@vscode/vsce": "4.1.1"
+    },
     "engines": {
         "vscode": "^1.13.0"
     },
@@ -14,25 +20,27 @@
     "contributes": {
         "themes": [
             {
-                "label": "One Dark Pro Monokai Darker",
+                "label": "Moxiao Theme",
                 "uiTheme": "vs-dark",
-                "path": "./themes/OneDarkProMonokaiDarker-color-theme.json"
+                "path": "./themes/moxiao-color-theme.json"
             }
         ]
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/eserozvataf/vscode-one-dark-pro-monokai-darker.git"
+        "url": "https://github.com/HarryJLS/moxiao-idetheme.git"
     },
     "bugs": {
-        "url": "https://github.com/eserozvataf/vscode-one-dark-pro-monokai-darker/issues"
+        "url": "https://github.com/HarryJLS/moxiao-idetheme/issues"
     },
-    "homepage": "https://github.com/eserozvataf/vscode-one-dark-pro-monokai-darker/blob/master/README.md",
+    "homepage": "https://github.com/HarryJLS/moxiao-idetheme#readme",
     "keywords": [
         "vscode",
         "theme",
+        "moxiao",
         "onedark",
-        "monokai",
+        "vivid",
+        "italic",
         "darker"
     ],
     "author": "Eser Ozvataf <eser@ozvataf.com> (http://eser.ozvataf.com)",

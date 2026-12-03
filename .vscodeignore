@@ -1,0 +1,15 @@
+.git/**
+.github/**
+.gitignore
+.vscodeignore
+node_modules/**
+dist/**
+package-lock.json
+.DS_Store
+**/.DS_Store
+
+# Screenshots still show the pre-Moxiao colors and are not referenced by the README.
+# Drop them from the package until they are retaken.
+images/screenshots/**
+
+*.vsix
