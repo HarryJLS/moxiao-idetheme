@@ -37,6 +37,29 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+  marketplace:
+    name: Publish to VS Marketplace
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      id-token: write
+    steps:
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Download VSIX
+        uses: actions/download-artifact@v7.0.0
+        with:
+          name: moxiao-theme-vsix
+          path: dist
+
+      - name: Publish to VS Marketplace
+        run: npx --yes @vscode/vsce@4.1.1 publish --packagePath dist/*.vsix --oidc
+
   release:
     name: Publish release
     if: startsWith(github.ref, 'refs/tags/')
