@@ -1,6 +1,8 @@
-# Moxiao Theme
+# Moxiao One Dark Themes
 
 A vivid dark theme for Visual Studio Code — near-black backgrounds with high-saturation syntax colors.
+
+主打一个花里胡哨，支持各种语言。
 
 Ported from a personal IntelliJ IDEA color scheme (`One Dark Vivid Italic`), so the same code reads
 the same way in both editors. Backgrounds keep the near-black "Darker" palette rather than One Dark's
@@ -16,10 +18,24 @@ lighter `#282c34`.
   rules; Go comments use green italics
 * **Themed terminal** — all 16 ANSI colors, plus git decorations and bracket-pair colors
 
+## Screenshots
+
+**Java**
+
+![Moxiao One Dark Themes in Java](images/screenshots/java.png)
+
+**Go**
+
+![Moxiao One Dark Themes in Go](images/screenshots/go.png)
+
+**Rust**
+
+![Moxiao One Dark Themes in Rust](images/screenshots/rust.png)
+
 ## Installation
 
-Install **Moxiao Theme** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Moxiao.moxiao-theme)
-or search for `Moxiao Theme` in the Extensions view.
+Install **Moxiao One Dark Themes** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Moxiao.moxiao-theme)
+or search for `Moxiao One Dark Themes` in the Extensions view.
 
 You can also download the `.vsix` from the [Releases](https://github.com/HarryJLS/moxiao-idetheme/releases) page.
 Tagged builds are published there directly; any other build is available as the
@@ -35,7 +51,7 @@ Copy or symlink this folder into your VS Code extensions directory, then reload 
 %USERPROFILE%\.vscode\extensions\moxiao-theme   # Windows
 ```
 
-Then pick **Moxiao Theme** from `Preferences: Color Theme` (`ctrl/command + k`, `ctrl/command + t`).
+Then pick **Moxiao One Dark Themes** from `Preferences: Color Theme` (`ctrl/command + k`, `ctrl/command + t`).
 
 Semantic highlighting is enabled by the theme itself; no settings change is needed.
 

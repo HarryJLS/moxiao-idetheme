@@ -3,7 +3,7 @@
 ## 项目概览
 
 `moxiao-theme` 是一个纯声明式的 VS Code 颜色主题扩展，没有 `src/` 或 `extension.ts` 运行时代码。
-发布者 ID 为 `Moxiao`，扩展 ID 为 `Moxiao.moxiao-theme`。
+发布者 ID 为 `Moxiao`，扩展显示名为 `Moxiao One Dark Themes`，扩展 ID 保持为 `Moxiao.moxiao-theme`。
 
 配色移植自个人 IntelliJ IDEA 配色方案（`One Dark Vivid Italic`）：保留近黑背景
 （编辑器 `#121212`、状态栏/标题栏 `#020202`）和高饱和语法色（青柠注释、青绿字符串、品红关键字、
@@ -15,7 +15,7 @@
 package.json                         扩展清单（contributes.themes、publisher、version、package 脚本）
 themes/moxiao-color-theme.json       唯一主题定义（colors / tokenColors / semanticTokenColors）
 images/icon.png                      扩展图标（400x400 PNG，自定义 M 字母图标）
-images/screenshots/                  旧配色截图，README 未引用，被 .vscodeignore 排除
+images/screenshots/                  README 截图（Java / Go / Rust），被 .vscodeignore 排除出 VSIX
 .github/workflows/package-vsix.yml   打包、GitHub Release 与 Marketplace 发布流水线
 .vscodeignore                        控制哪些文件进入 VSIX
 README.md                            安装、构建与使用说明
@@ -24,7 +24,8 @@ node_modules/                        依赖（已忽略）
 ```
 
 `.vscodeignore` 已排除 `.git/**`、`.github/**`、`node_modules/**`、`dist/**`、`package-lock.json`、
-旧截图和 `*.vsix`，打包结果只包含清单、主题、图标、README、LICENSE 和 contributors.md。
+`AGENTS.md`、README 截图和 `*.vsix`，打包结果只包含清单、主题、图标、README、LICENSE 和 contributors.md。
+README 中的截图通过 GitHub raw 链接展示，因此截图必须提交并推送到仓库。
 
 ## 构建与验证
 
@@ -48,6 +49,8 @@ node_modules/                        依赖（已忽略）
   Marketplace 拒绝，报错为 “icon is too similar to an existing icon”）；保持不小于 128x128 的 PNG，
   当前为 400x400。
 - `package.json` 的 `publisher` 必须是 `Moxiao`；扩展 ID 由 publisher 和 name 决定，修改会导致变成新扩展。
+- 扩展显示名与主题选择器名称均为 `Moxiao One Dark Themes`（`displayName` 与 `contributes.themes[0].label`），
+  保持 `name` 为 `moxiao-theme` 以维持现有扩展 ID `Moxiao.moxiao-theme`。
 
 ## 提交与发布规范
 
