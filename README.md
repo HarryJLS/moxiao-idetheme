@@ -18,10 +18,13 @@ lighter `#282c34`.
 
 ## Installation
 
-Download the `.vsix` from the [Releases](https://github.com/HarryJLS/moxiao-idetheme/releases) page.
+Install **Moxiao Theme** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Moxiao.moxiao-theme)
+or search for `Moxiao Theme` in the Extensions view.
+
+You can also download the `.vsix` from the [Releases](https://github.com/HarryJLS/moxiao-idetheme/releases) page.
 Tagged builds are published there directly; any other build is available as the
 `moxiao-theme-vsix` artifact of a **Package VSIX** run under the **Actions** tab.
-In VS Code, run **Extensions: Install from VSIX...** from the command palette and select that file.
+Then run **Extensions: Install from VSIX...** from the command palette and select that file.
 
 For local development, you can also use the folder directly:
 
@@ -48,11 +51,12 @@ npm run package
 The VSIX is written to `dist/`. GitHub Actions runs the same build on pushes,
 pull requests, and manual dispatches, and keeps the downloadable artifact for 30 days.
 
-Pushing a tag publishes the built VSIX as a GitHub Release:
+Pushing a tag builds the VSIX, publishes it as a GitHub Release, and publishes it to the
+Visual Studio Marketplace via GitHub Actions OIDC trusted publishing:
 
 ```sh
-git tag v2.0.0
-git push origin v2.0.0
+git tag v2.0.1
+git push origin v2.0.1
 ```
 
 ## Requirements
