@@ -12,15 +12,16 @@
 ## 目录结构
 
 ```
-package.json                         扩展清单（contributes.themes、publisher、version、package 脚本）
-themes/moxiao-color-theme.json       唯一主题定义（colors / tokenColors / semanticTokenColors）
-images/icon.png                      扩展图标（400x400 PNG，自定义 M 字母图标）
-images/screenshots/                  README 截图（Java / Go / Rust），被 .vscodeignore 排除出 VSIX
-.github/workflows/package-vsix.yml   打包、GitHub Release 与 Marketplace 发布流水线
-.vscodeignore                        控制哪些文件进入 VSIX
-README.md                            安装、构建与使用说明
-dist/                                本地/CI 打包输出（已忽略，不要提交）
-node_modules/                        依赖（已忽略）
+package.json                                扩展清单（contributes.themes、publisher、version、package 脚本）
+themes/moxiao-color-theme.json              暗色主题定义（Moxiao One Dark Themes）
+themes/moxiao-fresh-light-color-theme.json  清新亮色主题定义（Moxiao Fresh Light）
+images/icon.png                             扩展图标（400x400 PNG，自定义 M 字母图标）
+images/screenshots/                         README 截图（Java / Go / Rust），被 .vscodeignore 排除出 VSIX
+.github/workflows/package-vsix.yml          打包、GitHub Release 与 Marketplace 发布流水线
+.vscodeignore                               控制哪些文件进入 VSIX
+README.md                                   安装、构建与使用说明
+dist/                                       本地/CI 打包输出（已忽略，不要提交）
+node_modules/                               依赖（已忽略）
 ```
 
 `.vscodeignore` 已排除 `.git/**`、`.github/**`、`node_modules/**`、`dist/**`、`package-lock.json`、
@@ -34,16 +35,17 @@ README 中的截图通过 GitHub raw 链接展示，因此截图必须提交并�
 - `npm run package`：执行 `vsce package --no-dependencies --out dist/`，产出
   `dist/moxiao-theme-<version>.vsix`。
 - 当前仓库没有单元测试、类型检查或 lint 脚本。修改后至少验证：
-  1. `themes/moxiao-color-theme.json` 是合法 JSON；
+  1. `themes/` 下的所有主题文件都是合法 JSON；
   2. `npm run package` 成功；
   3. 生成的 VSIX 中 `extension.vsixmanifest` 的 `Publisher="Moxiao"` 与版本号正确。
 - 本地生成的 `dist/`、`*.vsix` 已被 `.gitignore` 忽略，不要提交。
 
 ## 主题与资源约定
 
-- 只编辑源文件 `themes/moxiao-color-theme.json`，不要改 VSIX 内的文件或引入第二份主题。
-- 保持近黑背景和当前高饱和配色风格；新增或修改 token 颜色前先对照现有 `semanticTokenColors`，
-  避免与语言级覆盖冲突。
+- 只编辑 `themes/` 下的源文件，不要改 VSIX 内的文件。
+- 暗色主题（`themes/moxiao-color-theme.json`）保持近黑背景和高饱和配色风格；清新亮色主题
+  （`themes/moxiao-fresh-light-color-theme.json`）保持浅薄荷白底与高可读性的多彩清新风格；
+  新增或修改 token 颜色前先对照现有 `semanticTokenColors`，避免与语言级覆盖冲突。
 - 属性变化影响用户可见效果时同步更新 `README.md` 的亮点说明（Highlights）。
 - `images/icon.png` 必须与商店现有图标明显区分（通用的 React 原子图标曾因与已有图标过于相似被
   Marketplace 拒绝，报错为 “icon is too similar to an existing icon”）；保持不小于 128x128 的 PNG，
